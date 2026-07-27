@@ -1102,7 +1102,7 @@ a {
     }
 
     .content1 {
-        background: url("../../images/contact.jpg") no-repeat;
+        background: url("../images/contact.jpg") no-repeat;
         background-size: cover; 
         background-position: center -7rem;
         // width: 100%;
@@ -1125,7 +1125,7 @@ a {
     }
 
     .content2 {
-        background: url("../../images/company.jpg") no-repeat;
+        background: url("../images/company.jpg") no-repeat;
         background-size: cover; 
         background-position: center;
         
@@ -1154,7 +1154,7 @@ a {
         width: 200%; 
         height: 100%;
         // background-image: url('https://images.unsplash.com/photo-1736182792109-2db1c298a703?q=80&w=2970&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); /* オーバーレイ画像 */
-        background-image: url('../../images/contact.jpg');
+        background-image: url('../images/contact.jpg');
         background-size: cover; /* 背景画像をフィット */
         background-position: center 16%;
         opacity: 0; /* 初期状態は非表示 */
@@ -1172,7 +1172,7 @@ a {
         right: 0%; 
         width: 200%; /* 幅を2倍に設定 */
         height: 100%;
-        background-image: url('../../images/company.jpg'); /* オーバーレイ画像 */
+        background-image: url('../images/company.jpg'); /* オーバーレイ画像 */
         background-size: cover; /* 背景画像をフィット */
         background-position: center;
         opacity: 0; /* 初期状態は非表示 */
