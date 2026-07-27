@@ -979,7 +979,7 @@ a {
   z-index: 3;
 }
 .footer .content1 {
-  background: url("../../images/contact.jpg") no-repeat;
+  background: url("../images/contact.jpg") no-repeat;
   background-size: cover;
   background-position: center -7rem;
 }
@@ -997,7 +997,7 @@ a {
   opacity: 0.5;
 }
 .footer .content2 {
-  background: url("../../images/company.jpg") no-repeat;
+  background: url("../images/company.jpg") no-repeat;
   background-size: cover;
   background-position: center;
 }
@@ -1017,7 +1017,7 @@ a {
   left: 0%;
   width: 200%;
   height: 100%;
-  background-image: url("../../images/contact.jpg");
+  background-image: url("../images/contact.jpg");
   background-size: cover; /* 背景画像をフィット */
   background-position: center 16%;
   opacity: 0; /* 初期状態は非表示 */
@@ -1036,7 +1036,7 @@ a {
   right: 0%;
   width: 200%; /* 幅を2倍に設定 */
   height: 100%;
-  background-image: url("../../images/company.jpg"); /* オーバーレイ画像 */
+  background-image: url("../images/company.jpg"); /* オーバーレイ画像 */
   background-size: cover; /* 背景画像をフィット */
   background-position: center;
   opacity: 0; /* 初期状態は非表示 */
